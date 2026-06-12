@@ -1,0 +1,189 @@
+.ig {
+  text-align: left;
+  color: var(--text-h);
+}
+
+.ig-header {
+  border-bottom: 1px solid var(--border);
+  padding: 14px 24px;
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 10;
+}
+.ig-logo {
+  font-family: 'Segoe Script', 'Brush Script MT', cursive;
+  font-size: 28px;
+  color: var(--text-h);
+}
+
+.ig-main {
+  max-width: 935px;
+  margin: 0 auto;
+  padding: 32px 24px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ---------- Profile ---------- */
+.profile {
+  display: flex;
+  gap: 56px;
+  align-items: center;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--border);
+}
+.profile-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  background:
+    linear-gradient(var(--bg), var(--bg)) padding-box,
+    linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888) border-box;
+  padding: 3px;
+  border: 3px solid transparent;
+}
+.profile-info { flex: 1; }
+.profile-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.profile-username {
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0;
+}
+.profile-stats {
+  display: flex;
+  gap: 28px;
+  margin-bottom: 16px;
+  color: var(--text-h);
+}
+.profile-stats strong { font-weight: 600; }
+.profile-bio { line-height: 1.4; }
+.profile-name { font-weight: 600; }
+.profile-job { color: var(--text); font-size: 14px; margin-bottom: 4px; }
+.profile-bio p { margin: 4px 0; }
+.profile-links { margin-top: 6px; display: flex; gap: 12px; }
+.profile-links a {
+  color: #0095f6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-h);
+  padding: 7px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+.btn:hover { background: var(--social-bg); }
+.btn-primary {
+  background: #0095f6;
+  color: white;
+  border-color: #0095f6;
+}
+.btn-primary:hover { background: #1877f2; }
+.btn-primary:disabled { opacity: .6; cursor: not-allowed; }
+
+/* ---------- Cards ---------- */
+.card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+/* ---------- Composer ---------- */
+.composer h2 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.composer form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.composer input,
+.composer textarea {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+  background: var(--code-bg);
+  color: var(--text-h);
+  resize: vertical;
+}
+.composer input:focus,
+.composer textarea:focus {
+  outline: none;
+  border-color: #0095f6;
+}
+.composer .btn-primary { align-self: flex-start; }
+.error {
+  color: #ed4956;
+  font-size: 14px;
+}
+
+/* ---------- Feed ---------- */
+.feed { display: flex; flex-direction: column; gap: 16px; }
+.feed-title {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 12px;
+  color: var(--text);
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  text-align: center;
+  font-weight: 600;
+}
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.post-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+.post-author { font-weight: 600; color: var(--text-h); font-size: 14px; }
+.post-time { color: var(--text); font-size: 12px; }
+.post-title {
+  margin: 4px 0 6px;
+  font-size: 17px;
+  font-weight: 600;
+}
+.post-body {
+  margin: 0;
+  white-space: pre-wrap;
+  color: var(--text-h);
+}
+.muted { color: var(--text); text-align: center; padding: 20px; }
+
+@media (max-width: 720px) {
+  .profile { flex-direction: column; gap: 20px; text-align: center; align-items: center; }
+  .profile-top { justify-content: center; }
+  .profile-stats { justify-content: center; }
+  .profile-avatar { width: 110px; height: 110px; }
+}
